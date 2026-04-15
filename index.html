@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de cadastro</title>
+</head>
+<body>
+
+    <form id="id_formulario">
+        <fieldset>
+            <legend>Cadastro</legend>
+
+            <label for="id_nome">Nome:
+                <input type="text"
+                id="id_nome"
+                placeholder="Digite seu nome"
+                required>
+            </label>
+            <br>
+
+            <label for="id_email">Email:
+                <input type="email"
+                id="id_email"
+                placeholder="Digite seu e-mail"
+                required>
+            </label>
+            <br>
+
+            <label for="id_idade">Idade:
+                <input type="number"
+                id="id_idade"
+                placeholder="Digite sua idade"
+                required>
+            </label>
+            <br>
+            
+            <fieldset>
+                <legend>Radio - S</legend>
+
+                <label for="m">
+                    <input type="radio"
+                    name="radio_s"
+                    id="m"
+                    value="masculino"
+                    >M
+                </label>
+
+                <label for="f">
+                    <input type="radio"
+                    name="radio_s"
+                    id="f"
+                    value="feminino"
+                    >F
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Checkbox - Tecnologias</legend>
+
+                <label for="id_java">
+                    <input type="checkbox"
+                    name="checkbox_tech"
+                    id="id_java"
+                    value="java"
+                    >Java
+                </label>
+
+                <label for="id_js">
+                    <input type="checkbox"
+                    name="checkbox_tech"
+                    id="id_js"
+                    value="js">JS
+                </label>
+                
+                <label for="id_python">
+                    <input type="checkbox"
+                    name="checkbox_tech"
+                    id="id_python"
+                    value="python">Python
+                </label>
+            </fieldset>
+
+            <button type="submit">Cadastrar</button>
+            <button type="reset">Limpar dados</button>
+        </fieldset>
+    </form>
+
+    <script src="script_externo.js"></script>
+</body>
+</html>
